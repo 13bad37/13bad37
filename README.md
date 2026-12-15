@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=46&duration=1500&pause=3000&color=9856E8&center=true&vCenter=true&width=240&height=86&lines=Nonso" alt="Nonso" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=40&duration=2000&pause=2200&color=9856E8&center=true&vCenter=true&width=800&height=86&lines=Hello%2C+I%27m+Nonso.;Welcome+to+my+GitHub+profile." alt="Hello, I'm Nonso. Welcome to my GitHub profile." />
 </p>
 
 <p align="center">
